@@ -1,0 +1,144 @@
+/* ===== Whole page ===== */
+html { 
+  scroll-behavior: smooth; 
+  scroll-padding-top: 90px; 
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;   /* change font here */
+  background: #f6f4ff;              /* page colour */
+  color: #1e1b4b;                   /* text colour */
+  line-height: 1.6;
+}
+a { 
+  color: inherit; 
+}
+
+/* ===== Top bar ===== */
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: #312e81;              /* bar colour */
+  color: white;
+}
+.logo { 
+  font-size: 22px; 
+  font-weight: bold; 
+  text-decoration: none; 
+}
+nav { 
+  display: flex; 
+  gap: 20px; 
+  align-items: center; 
+}
+nav a { 
+  text-decoration: none; 
+}
+nav a:hover { 
+  color: #fde68a; 
+}     /* colour on mouse over */
+#menu { 
+  display: none; 
+}
+
+/* ===== Sections ===== */
+section { 
+  max-width: 800px; 
+  margin: 0 auto; 
+  padding: 40px 20px; 
+}
+h2 { 
+  color: #6d28d9; 
+}              /* heading colour */
+
+/* ===== Intro banner ===== */
+.hero {
+  margin-top: 20px;
+  text-align: center;
+  background: #7e22ce;              /* banner colour */
+  color: white;
+  border-radius: 15px;
+}
+.hero h1 { 
+  font-size: 40px; 
+}
+
+/* ===== Buttons ===== */
+button, .button {
+  display: inline-block;
+  padding: 8px 16px;
+  background: #fde68a;              /* button colour */
+  color: #1e1b4b;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* ===== Projects ===== */
+article {
+  background: white;                /* box colour */
+  padding: 20px;
+  margin-bottom: 15px;
+  border-left: 5px solid #db2777;
+  border-radius: 8px;
+}
+
+/* ===== Skills ===== */
+.skills { 
+  display: flex; 
+  gap: 10px; 
+  padding: 0; 
+  list-style: none; 
+}
+.skills li { 
+  padding: 8px 20px; 
+  background: #4338ca; 
+  color: white; 
+  border-radius: 20px; 
+}
+
+/* ===== Contact form ===== */
+input, textarea {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0 15px;
+}
+footer { 
+  text-align: center; 
+  padding: 20px; 
+}
+
+/* ===== Dark mode ===== */
+body.dark { 
+  background: #14112e; 
+  color: #ede9fe; 
+}
+body.dark h2 { 
+  color: #f9a8d4; 
+}
+body.dark article { 
+  background: #241f4a; 
+}
+
+/* ===== Mobile screens ===== */
+@media (max-width: 800px) {
+  #menu { display: block; }
+  nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    padding: 15px;
+    background: #312e81;
+  }
+  nav.open { display: flex; }
+}

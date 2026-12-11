@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sahu Yashi | Data Analyst</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a href="#home" class="logo">Sahu Yashi</a>
+    <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a href="#resume">Resume</a>
+      <button id="theme">Dark mode</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>I’m Sahu Yashi</h1>
+      <p>Information technology graduate based in Mumbai.</p>
+      <a class="button" href="#projects">See my projects</a>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <h3>Personal info</h3>
+      <p>Name: Sahu Yashi<br>
+      Mobile: <a href="tel:+918591917717">8591917717</a><br>
+      Email: <a href="mailto:yashisahu123098@gmail.com">yashisahu123098@gmail.com</a><br>
+      Location: Mumbai<br>
+      Qualification: Bachelor of Science in Information Technology</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article>
+        <h3>College placement portal</h3>
+        <p>A placement portal for a college, made using HTML.</p>
+      </article>
+      <article>
+        <h3>Basic computer skills among rural students</h3>
+        <p>A project on basic computer skills among students in rural areas.</p>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills"><li>HTML</li><li>CSS</li><li>Excel</li></ul>
+    </section>
+
+    <section id="contact">
+      <h2>Contact me</h2>
+      <form id="form">
+        <label>Name <input name="name" required></label>
+        <label>Message <textarea name="message" rows="4" required></textarea></label>
+        <button class="button">Open email draft</button>
+      </form>
+    </section>
+
+    <section id="resume">
+      <h2>Resume</h2>
+      <p><a class="button" href="Yashi_Sahu_Resume_Updated.pdf" download>Download resume</a></p>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Sahu Yashi</footer>
+  <script src="script.js"></script>
+</body>
+</html>
